@@ -71,5 +71,38 @@
 </div>
 
 <script src="script.js"></script>
+<form id="zakazForma">
+  <input type="text" id="ism" placeholder="Ismingiz" required />
+  <input type="tel" id="telefon" placeholder="+998 90 123 45 67" required />
+  <input type="text" id="mahsulot" placeholder="Qaysi mahsulot?" required />
+  <textarea id="izoh" placeholder="Izoh (ixtiyoriy)"></textarea>
+  <button type="submit">Zakaz berish</button>
+</form>
+
+<script>
+  document.getElementById("zakazForma").addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    const body = {
+      ism: document.getElementById("ism").value,
+      telefon: document.getElementById("telefon").value,
+      mahsulot: document.getElementById("mahsulot").value,
+      izoh: document.getElementById("izoh").value,
+    };
+
+    const res = await fetch("/.netlify/functions/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+
+    if (res.ok) {
+      alert("Zakazingiz qabul qilindi!");
+      e.target.reset();
+    } else {
+      alert("Xatolik yuz berdi, qayta urinib ko'ring");
+    }
+  });
+</script>
 </body>
 </html>
