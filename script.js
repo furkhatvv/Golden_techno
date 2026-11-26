@@ -5,7 +5,7 @@ const TG = 'https://t.me/golden_electronics_uz';
 
 const REGIONS = ['Toshkent shahri', 'Toshkent viloyati', 'Andijon', 'Buxoro', "Farg'ona", 'Jizzax',
   'Xorazm', 'Namangan', 'Navoiy', 'Qashqadaryo', "Qoraqalpog'iston Respublikasi", 'Samarqand',
-  'Sirdaryo', 'Surxondaryo'];
+  'Sirdaryo', 'Surxondaryo']; 
 
 // Mahsulotlarni shu yerda tahrirlang. Nomlar, narxlar va rasmlar namuna uchun.
 const PRODUCTS = [
