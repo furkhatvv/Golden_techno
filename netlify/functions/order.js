@@ -4,18 +4,13 @@ exports.handler = async (event) => {
   }
 
   try {
-    const { ism, telefon, mahsulot, izoh } = JSON.parse(event.body || "{}");
-
-    if (!ism || !telefon || !mahsulot) {
-      return { statusCode: 400, body: JSON.stringify({ error: "Ma'lumot yetarli emas" }) };
-    }
+    const d = JSON.parse(event.body || "{}");
 
     const text =
       `🛒 Yangi zakaz!\n\n` +
-      `👤 Ism: ${ism}\n` +
-      `📞 Telefon: ${telefon}\n` +
-      `📦 Mahsulot: ${mahsulot}\n` +
-      `📝 Izoh: ${izoh || "yo'q"}`;
+      Object.entries(d)
+        .map(([k, v]) => `${k}: ${typeof v === "object" ? JSON.stringify(v) : v}`)
+        .join("\n");
 
     const res = await fetch(
       `https://api.telegram.org/bot${process.env.BOT_TOKEN}/sendMessage`,

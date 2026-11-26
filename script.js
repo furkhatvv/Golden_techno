@@ -1,7 +1,7 @@
 // ====== SOZLAMALAR ======
 // Buyurtma Netlify funksiyasiga yuboriladi, u esa Telegram botingizga jo'natadi.
-const ORDER_URL = '/.netlify/functions/order';
-const TG = 'https://t.me/golden_electronics_uz';
+const ORDER_URL = '/.netlify/functions/order  ';
+
 
 const REGIONS = ['Toshkent shahri', 'Toshkent viloyati', 'Andijon', 'Buxoro', "Farg'ona", 'Jizzax',
   'Xorazm', 'Namangan', 'Navoiy', 'Qashqadaryo', "Qoraqalpog'iston Respublikasi", 'Samarqand',
