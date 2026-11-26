@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Golden — Maishiy texnika</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-glow"></div>
+
+<header class="topbar">
+  <a href="#top" class="logo">GOLDEN<small>techno</small></a>
+  <nav>
+    <a href="#katalog">Katalog</a>
+    <a href="#lokatsiya">Lokatsiya</a>
+    <a href="#aloqa">Aloqa</a>
+    <button class="cart-btn" id="cartBtn" type="button">🛒 <span id="cartCount">0</span></button>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <span class="orb" style="top:14%;left:6%">🧊</span>
+  <span class="orb" style="top:22%;right:8%;animation-delay:-2s">📺</span>
+  <span class="orb" style="bottom:14%;left:12%;animation-delay:-4s">🧺</span>
+  <span class="orb" style="bottom:20%;right:10%;animation-delay:-1s">🌬️</span>
+  <div class="badge">🚚 Butun O'zbekiston bo'ylab yetkazib berish</div>
+  <h1>Uyingiz uchun <span class="grad">sifatli</span> maishiy texnika</h1>
+  <p>Muzlatgich, kir yuvish mashinasi, televizor, konditsioner va boshqalar — mahsulotlar, qulay narx.</p>
+  <div class="hero-btns">
+    <a class="btn btn-gold" href="#katalog">Katalogni ko'rish →</a>
+    <a class="btn btn-ghost" href="#lokatsiya">📍 Lokatsiya</a>
+  </div>
+</section>
+
+<section id="katalog">
+  <div class="title reveal"><h2>Katalog</h2><p>Kerakli kategoriyani tanlang</p></div>
+  <div class="filters" id="brands"></div>
+<div class="filters" id="filters"></div>
+<div class="filters" id="types" hidden></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="aloqa">
+  <div class="title reveal"><h2>Biz bilan bog'laning</h2><p>Savollaringiz bo'lsa, yozing yoki qo'ng'iroq qiling</p></div>
+  <div class="contact">
+    <a class="c-link reveal" href="https://www.instagram.com/golden_texno_uz/" target="_blank" rel="noopener"><div class="ic">📸</div><div><b>Instagram</b><span>@golden_texno_uz</span></div></a>
+    <a class="c-link reveal" href="tel:+998901234567"><div class="ic">📞</div><div><b>Telefon</b><span>+998981300858,
++998904747070,
++998981008909,
++998997587322.</span></div></a>
+  </div>
+</section>
+
+<footer>© 2026 Golden · Butun O'zbekiston bo'ylab yetkazib berish</footer>
+
+<button class="bar" id="bar" type="button" hidden><span id="bc"></span><span>Rasmiylashtirish →</span></button>
+<div class="ov" id="ov"><div class="sh" id="sh" role="dialog" aria-modal="true" aria-label="Buyurtma"></div></div>
+<div class="toast" id="toast"></div>
+<div class="modal" id="modal" hidden>
+  <div class="modal-card">
+    <div class="big">🎉</div>
+    <h3>Buyurtma qabul qilindi!</h3>
+    <p>Tez orada siz bilan bog'lanamiz.</p>
+    <button class="btn btn-gold" id="modalClose" type="button">Yopish</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
